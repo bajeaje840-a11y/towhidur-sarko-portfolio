@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://towhidur-portfolio.vercel.app/sitemap.xml
